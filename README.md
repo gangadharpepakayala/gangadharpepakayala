@@ -1,17 +1,19 @@
  
 <div align="center">
 
-# 👋 Hey, I'm Gangadhar Pepakayala!
+# 👋 Hi, I'm Gangadhar Pepakayala
 
-### 💻 Junior Software Engineer | Full-Stack Developer | AI Enthusiast
+### Junior Software Engineer | Full-Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;Backend+%26+Database+Developer;Exploring+AI+%26+Modern+Technologies;Always+Learning+Something+New!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;Developing+REST+APIs+%26+Backend+Systems;Working+with+.NET+%26+Angular;Exploring+AI+%26+Modern+Technologies" />
+
+<p>
+  <a href="https://gangadharportfolio.netlify.app">Portfolio</a> •
+  <a href="https://linkedin.com/in/gangadhar-pepakayala-61b388237">LinkedIn</a> •
+  <a href="mailto:gangadharpepakayala22@gmail.com">Email</a>
+</p>
 
 📍 Hyderabad, India
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9B8AFB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gangadharportfolio.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gangadhar-pepakayala-61b388237)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/gangadharpepakayala)
 
 </div>
 
@@ -19,116 +21,70 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate software developer currently working as a **Junior Software Engineer at Clove Technologies Pvt. Ltd.**
+I'm a Junior Software Engineer passionate about building practical software solutions and scalable applications.
 
-- 🔭 Working on real-world full-stack applications.
-- ⚙️ Experienced in backend development, REST APIs and database management.
-- 🌱 Exploring modern web technologies and AI-powered applications.
-- 💡 Interested in building scalable, efficient and user-friendly solutions.
-- 🎯 Focused on continuously improving my development skills.
+Currently working at **Clove Technologies Pvt. Ltd.**, primarily focused on backend development, database engineering and full-stack application development.
 
----
-
-## 🛠️ Tech Stack
-
-### Languages
-<p>
-<img src="https://skillicons.dev/icons?i=cs,python,java,js,ts" />
-</p>
-
-### Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=angular,react,html,css,bootstrap,tailwind" />
-</p>
-
-### Backend Development
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,django,flask" />
-</p>
-
-### Database & Tools
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,docker" />
-</p>
+- 🔹 Developing RESTful APIs using ASP.NET Core.
+- 🔹 Building interactive applications using Angular and React.
+- 🔹 Designing and optimizing SQL Server databases and stored procedures.
+- 🔹 Exploring AI integrations and modern software development tools.
+- 🔹 Interested in clean architecture, performance optimization and problem-solving.
 
 ---
 
-## 🚀 Featured Projects
+## 💻 Technical Skills
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔊 Contextual Audio Description
+### Backend Development
 
-AI-powered assistive application for visually impaired users.
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,nodejs,django,flask" />
 
-- Real-time image understanding.
-- Voice-based question answering.
-- Contextual audio responses.
-
-**Tech:** Python, Flask, BLIP, Speech Recognition, NLP
+- ASP.NET Core
+- REST APIs
+- Entity Framework Core
+- Backend Architecture
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🪑 Carpentry Web Application
+### Frontend Development
 
-An online platform connecting customers with carpenters.
+<img src="https://skillicons.dev/icons?i=angular,react,html,css,js,ts,bootstrap,tailwind" />
 
-- Furniture shopping.
-- Custom design orders.
-- Product and order management.
-
-**Tech:** Python, HTML, CSS, Bootstrap, SQL
+- Angular
+- React
+- TypeScript
+- Responsive UI Development
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 AI-Powered Telegram Bot
+### Database
 
-A multifunctional Telegram bot integrating AI and external APIs.
+<img src="https://skillicons.dev/icons?i=mysql,postgres" />
 
-- Gemini AI-powered conversations.
-- Real-time weather information.
-- Image to PDF and DOC conversion.
-
-**Tech:** Python, Gemini API, Weather API
-
-</td>
-<td width="50%">
-
-### 🛍️ Beauty Products E-Commerce
-
-A React-based e-commerce frontend application.
-
-- Product browsing.
-- Component-based architecture.
-- Responsive user interface.
-
-**Tech:** React, Vite, JavaScript, CSS
+- Microsoft SQL Server
+- MySQL
+- Stored Procedures
+- Query Optimization
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎬 Netflix UI Clone
+### Tools & Technologies
 
-A frontend recreation of the Netflix landing page.
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 
-**Tech:** HTML, CSS
-
-</td>
-<td width="50%">
-
-### 🚗 Object Detection
-
-Machine learning-based object detection using YOLOv8.
-
-**Tech:** Python, YOLOv8, Machine Learning
+- Git & GitHub
+- Visual Studio / VS Code
+- Docker
+- Power BI
 
 </td>
 </tr>
@@ -136,11 +92,66 @@ Machine learning-based object detection using YOLOv8.
 
 ---
 
-## 📊 GitHub Analytics
+## 🚀 Projects
+
+### 🔊 Contextual Audio Description
+**AI-powered assistive application for visually impaired users**
+
+- Real-time image understanding and visual question answering.
+- Voice-based interaction and contextual audio responses.
+- Helps users understand their surroundings.
+
+`Python` `Flask` `BLIP` `Speech Recognition` `NLP`
+
+### 🛍️ Beauty Products E-Commerce
+**React-based e-commerce application**
+
+- Product browsing and interactive UI.
+- Component-based frontend architecture.
+- Responsive application design.
+
+`React` `Vite` `JavaScript` `CSS`
+
+### 🤖 AI-Powered Telegram Bot
+**Multifunctional AI-powered Telegram assistant**
+
+- Gemini AI-based question answering.
+- Real-time weather updates.
+- Image conversion into PDF and DOC files.
+
+`Python` `Gemini API` `Weather API`
+
+### 🪑 Carpentry Web Application
+**Online furniture shopping and custom-order platform**
+
+- Furniture product showcase.
+- Custom furniture design orders.
+- Customer and order management.
+
+`Python` `HTML` `CSS` `Bootstrap` `SQL`
+
+### 🚗 Object Detection
+**Computer vision project using YOLOv8**
+
+- Vehicle detection using object detection models.
+- Experimentation with real-world image datasets.
+
+`Python` `YOLOv8` `Machine Learning`
+
+### 🎬 Additional Projects
+
+- Spotify UI Clone – HTML, CSS, JavaScript.
+- Netflix UI Clone – HTML, CSS.
+- Weather Application – JavaScript and Weather API.
+- Simple Quiz Application – JavaScript.
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gangadharpepakayala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gangadharpepakayala&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gangadharpepakayala&layout=compact&theme=tokyonight&hide_border=true" />
 
@@ -152,28 +163,35 @@ Machine learning-based object detection using YOLOv8.
 
 ## 🌱 Currently Exploring
 
-- Advanced .NET and ASP.NET Core
-- Angular and modern frontend architecture
-- SQL Server performance optimization
-- AI integration in web applications
-- Cloud technologies and deployment
+- Advanced ASP.NET Core and software architecture.
+- Angular application development.
+- SQL Server performance optimization.
+- AI-powered application development.
+- Cloud technologies and deployment.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
-📧 **Email:** gangadharpepakayala22@gmail.com
+<a href="mailto:gangadharpepakayala22@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/gangadhar-pepakayala-61b388237">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/gangadharpepakayala">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://gangadharportfolio.netlify.app">
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gangadhar-pepakayala-61b388237)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge&logo=googlechrome)](https://gangadharportfolio.netlify.app)
-
-<br/>
+<br/><br/>
 
 ### ⭐ Thanks for visiting my profile!
 
-*Building, learning and growing — one project at a time.*
+*Code. Create. Learn. Repeat.*
 
 </div>
