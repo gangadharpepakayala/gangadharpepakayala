@@ -1,20 +1,18 @@
-
-
-\<div align="center">
+<div align="center">
 
 # 👋 Hey, I'm Gangadhar Pepakayala!
 
 ### 💻 Junior Software Engineer | Full-Stack Developer | AI Enthusiast
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;Backend+%26+Database+Developer;Exploring+AI+%26+Modern+Technologies;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=9B8AFB\&center=true\&vCenter=true\&width=600\&lines=Building+Scalable+Web+Applications;Backend+%26+Database+Developer;Exploring+AI+%26+Modern+Technologies;Always+Learning+Something+New)!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;Backend+%26+Database+Developer;Exploring+AI+%26+Modern+Technologies;Always+Learning+Something+New!" alt="Typing SVG" />
 
 📍 Hyderabad, India
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9B8AFB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gangadharportfolio.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gangadhar-pepakayala-61b388237)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/gangadharpepakayala)
 
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -33,36 +31,38 @@ I'm a passionate software developer currently working as a **Junior Software Eng
 ## 🛠️ Tech Stack
 
 ### Languages
-
-\<p> \<img src="[https://skillicons.dev/icons?i=cs,python,java,js,ts](https://skillicons.dev/icons?i=cs,python,java,js,ts)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=cs,python,java,js,ts" />
+</p>
 
 ### Frontend Development
-
-\<p> \<img src="[https://skillicons.dev/icons?i=angular,react,html,css,bootstrap,tailwind](https://skillicons.dev/icons?i=angular,react,html,css,bootstrap,tailwind)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=angular,react,html,css,bootstrap,tailwind" />
+</p>
 
 ### Backend Development
-
-\<p> \<img src="[https://skillicons.dev/icons?i=dotnet,nodejs,django,flask](https://skillicons.dev/icons?i=dotnet,nodejs,django,flask)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,django,flask" />
+</p>
 
 ### Database & Tools
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,docker](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,docker)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,docker" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-\<div align="center">
+<div align="center">
 
 *Exploring different areas of software development through web applications, developer tools, interactive games and UI experiments.*
 
-\</div>
+</div>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🛒 E-Commerce Application
 
@@ -72,7 +72,8 @@ An online shopping application focused on providing a smooth product browsing an
 - Modern shopping interface.
 - E-commerce functionality.
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🔐 JWT Decoder
 
@@ -82,9 +83,11 @@ A developer utility for decoding and inspecting JSON Web Tokens.
 - Inspect token headers and payloads.
 - Understand token claims and expiration.
 
-\</td> \</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🧩 Set Game
 
@@ -94,8 +97,8 @@ An interactive card-matching game based on identifying patterns and logical comb
 - Pattern recognition.
 - Dynamic game experience.
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🎲 Bingo Game
 
@@ -105,11 +108,11 @@ An interactive number-based Bingo game.
 - Player interaction.
 - Game progress management.
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🎟️ Tambola Game
 
@@ -120,8 +123,8 @@ A digital Tambola experience designed for interactive multiplayer gameplay.
 - Multiple claim options.
 - Winner management.
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🎵 Spotify UI Clone
 
@@ -131,11 +134,11 @@ A recreation of the Spotify music streaming interface.
 - Responsive layouts.
 - Component-based frontend.
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🎬 Netflix Homepage UI
 
@@ -145,8 +148,8 @@ A frontend recreation of the Netflix homepage.
 - Modern content layouts.
 - Responsive UI components.
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🎨 Portfolio Builder
 
@@ -156,29 +159,29 @@ A web application for creating and customizing professional portfolios.
 - Modern layouts.
 - Personal profile presentation.
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-\<div align="center">
+<div align="center">
 
+[![Explore Repositories](https://img.shields.io/badge/Explore_All_Projects-181717?style=for-the-badge&logo=github)](https://github.com/gangadharpepakayala?tab=repositories)
 
-
-\</div>
+</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=gangadharpepakayala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gangadharpepakayala\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gangadharpepakayala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gangadharpepakayala&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gangadharpepakayala\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gangadharpepakayala&layout=compact&theme=tokyonight&hide_border=true" />
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=gangadharpepakayala&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=gangadharpepakayala\&theme=tokyonight\&hide_border=true)" />
+<img width="70%" src="https://streak-stats.demolab.com?user=gangadharpepakayala&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
@@ -194,18 +197,18 @@ A web application for creating and customizing professional portfolios.
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-📧 **Email:** [gangadharpepakayala22@gmail.com](mailto\:gangadharpepakayala22@gmail.com)
+📧 **Email:** gangadharpepakayala22@gmail.com
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gangadhar-pepakayala-61b388237)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge&logo=googlechrome)](https://gangadharportfolio.netlify.app)
 
-
-
-\<br/>
+<br/>
 
 ### ⭐ Thanks for visiting my profile!
 
 *Building, learning and growing — one project at a time.*
 
-\</div>
+</div>
