@@ -1,19 +1,20 @@
- 
-<div align="center">
+
+
+\<div align="center">
 
 # 👋 Hey, I'm Gangadhar Pepakayala!
 
 ### 💻 Junior Software Engineer | Full-Stack Developer | AI Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;Backend+%26+Database+Developer;Exploring+AI+%26+Modern+Technologies;Always+Learning+Something+New!" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;Backend+%26+Database+Developer;Exploring+AI+%26+Modern+Technologies;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=9B8AFB\&center=true\&vCenter=true\&width=600\&lines=Building+Scalable+Web+Applications;Backend+%26+Database+Developer;Exploring+AI+%26+Modern+Technologies;Always+Learning+Something+New)!" alt="Typing SVG" />
 
 📍 Hyderabad, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9B8AFB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gangadharportfolio.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gangadhar-pepakayala-61b388237)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/gangadharpepakayala)
 
-</div>
+\
+
+
+\</div>
 
 ---
 
@@ -32,121 +33,152 @@ I'm a passionate software developer currently working as a **Junior Software Eng
 ## 🛠️ Tech Stack
 
 ### Languages
-<p>
-<img src="https://skillicons.dev/icons?i=cs,python,java,js,ts" />
-</p>
+
+\<p> \<img src="[https://skillicons.dev/icons?i=cs,python,java,js,ts](https://skillicons.dev/icons?i=cs,python,java,js,ts)" /> \</p>
 
 ### Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=angular,react,html,css,bootstrap,tailwind" />
-</p>
+
+\<p> \<img src="[https://skillicons.dev/icons?i=angular,react,html,css,bootstrap,tailwind](https://skillicons.dev/icons?i=angular,react,html,css,bootstrap,tailwind)" /> \</p>
 
 ### Backend Development
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,django,flask" />
-</p>
+
+\<p> \<img src="[https://skillicons.dev/icons?i=dotnet,nodejs,django,flask](https://skillicons.dev/icons?i=dotnet,nodejs,django,flask)" /> \</p>
 
 ### Database & Tools
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,docker" />
-</p>
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,docker](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,docker)" />
+\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+\<div align="center">
 
-### 🔊 Contextual Audio Description
+*Exploring different areas of software development through web applications, developer tools, interactive games and UI experiments.*
 
-AI-powered assistive application for visually impaired users.
+\</div>
 
-- Real-time image understanding.
-- Voice-based question answering.
-- Contextual audio responses.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**Tech:** Python, Flask, BLIP, Speech Recognition, NLP
+### 🛒 E-Commerce Application
 
-</td>
-<td width="50%">
+An online shopping application focused on providing a smooth product browsing and shopping experience.
 
-### 🪑 Carpentry Web Application
+- Product browsing and management.
+- Modern shopping interface.
+- E-commerce functionality.
 
-An online platform connecting customers with carpenters.
+\</td> \<td width="50%" valign="top">
 
-- Furniture shopping.
-- Custom design orders.
-- Product and order management.
+### 🔐 JWT Decoder
 
-**Tech:** Python, HTML, CSS, Bootstrap, SQL
+A developer utility for decoding and inspecting JSON Web Tokens.
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+- Decode JWT tokens.
+- Inspect token headers and payloads.
+- Understand token claims and expiration.
 
-### 🤖 AI-Powered Telegram Bot
+\</td> \</tr>
 
-A multifunctional Telegram bot integrating AI and external APIs.
+\<tr> \<td width="50%" valign="top">
 
-- Gemini AI-powered conversations.
-- Real-time weather information.
-- Image to PDF and DOC conversion.
+### 🧩 Set Game
 
-**Tech:** Python, Gemini API, Weather API
+An interactive card-matching game based on identifying patterns and logical combinations.
 
-</td>
-<td width="50%">
+- Interactive gameplay.
+- Pattern recognition.
+- Dynamic game experience.
 
-### 🛍️ Beauty Products E-Commerce
+\</td>
+\<td width="50%" valign="top">
 
-A React-based e-commerce frontend application.
+### 🎲 Bingo Game
 
-- Product browsing.
-- Component-based architecture.
-- Responsive user interface.
+An interactive number-based Bingo game.
 
-**Tech:** React, Vite, JavaScript, CSS
+- Random number generation.
+- Player interaction.
+- Game progress management.
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+\</td>
+\</tr>
 
-### 🎬 Netflix UI Clone
+\<tr>
+\<td width="50%" valign="top">
 
-A frontend recreation of the Netflix landing page.
+### 🎟️ Tambola Game
 
-**Tech:** HTML, CSS
+A digital Tambola experience designed for interactive multiplayer gameplay.
 
-</td>
-<td width="50%">
+- Ticket-based gameplay.
+- Number calling system.
+- Multiple claim options.
+- Winner management.
 
-### 🚗 Object Detection
+\</td>
+\<td width="50%" valign="top">
 
-Machine learning-based object detection using YOLOv8.
+### 🎵 Spotify UI Clone
 
-**Tech:** Python, YOLOv8, Machine Learning
+A recreation of the Spotify music streaming interface.
 
-</td>
-</tr>
-</table>
+- Modern music-player-inspired UI.
+- Responsive layouts.
+- Component-based frontend.
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%" valign="top">
+
+### 🎬 Netflix Homepage UI
+
+A frontend recreation of the Netflix homepage.
+
+- Streaming-platform-inspired design.
+- Modern content layouts.
+- Responsive UI components.
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🎨 Portfolio Builder
+
+A web application for creating and customizing professional portfolios.
+
+- Portfolio customization.
+- Modern layouts.
+- Personal profile presentation.
+
+\</td>
+\</tr>
+\</table>
+
+\<div align="center">
+
+
+
+\</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gangadharpepakayala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=gangadharpepakayala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gangadharpepakayala\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gangadharpepakayala&layout=compact&theme=tokyonight&hide_border=true" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gangadharpepakayala&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gangadharpepakayala\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=gangadharpepakayala&theme=tokyonight&hide_border=true" />
+\<img width="70%" src="[https://streak-stats.demolab.com?user=gangadharpepakayala&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=gangadharpepakayala\&theme=tokyonight\&hide_border=true)" />
 
-</div>
+\</div>
 
 ---
 
@@ -162,18 +194,18 @@ Machine learning-based object detection using YOLOv8.
 
 ## 🤝 Let's Connect
 
-<div align="center">
+\<div align="center">
 
-📧 **Email:** gangadharpepakayala22@gmail.com
+📧 **Email:** [gangadharpepakayala22@gmail.com](mailto\:gangadharpepakayala22@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gangadhar-pepakayala-61b388237)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge&logo=googlechrome)](https://gangadharportfolio.netlify.app)
 
-<br/>
+
+
+\<br/>
 
 ### ⭐ Thanks for visiting my profile!
 
 *Building, learning and growing — one project at a time.*
 
-</div>
+\</div>
